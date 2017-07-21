@@ -65,17 +65,3 @@ Returns an array of images from the site
 // getImages()
 $images = $obj->getImages();
 ```
-
-### Get Raw Meta Tags
-Returns an array of meta-tags in a key-value
-```php
-//getTags()
-$tags = $obj->getTags();
-```
-
-### Get Raw Page
-Gets raw source code of a webpage.
-```php
-// getRawData()
-$raw_data = $obj->getRawData();
-```
